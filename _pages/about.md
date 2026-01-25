@@ -7,25 +7,21 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I'm Che-Yen (哲嚴), currently pursuing my Master's degree in Information Engineering at Chang Gung University. I am a lively and outgoing individual with a strong eagerness to learn and grow.
+您好，我是張哲嚴，目前就讀於長庚大學資訊工程研究所，預計於 2026 年 2 月取得碩士學位。
 
-During my high school years, I served as the Vice President of a service-oriented club and as the Vice Coordinator for orientation events. Later, in my undergraduate studies, I actively engaged in various extracurricular activities, including department clubs, friendship associations, baking clubs, and community service teams.
+在學期間，我曾多次參與社團與大型活動，並於高中與大學階段擔任活動幹部，累積人員協調、活動規劃與執行的實務經驗，培養良好的溝通能力與團隊合作精神。研究所期間，碩一擔任「作業系統」與「作業系統實務」課程助教，協助學生理解課程理論與實作問題，過程中強化了我在技術表達、教學引導與問題分析上的能力；碩二則於新竹科學園區企業實習半年，實際參與企業內部系統開發與專案協作，對業界開發流程與團隊合作模式有更具體的認識。
 
-During my high school years, I served as the Vice President of a service-oriented club and as the Vice Coordinator for orientation events. Later, in my undergraduate studies, I actively engaged in various extracurricular activities, including department clubs, friendship associations, baking clubs, and community service teams.
+此外，我亦成功通過校內碩士班培育獎助學金（兩學年），獲得學習表現上的肯定。
 
-In my first year of graduate school, I served as a Teaching Assistant for Operating Systems and Operating Systems Practices. I was also honored to receive the Graduate Student Cultivation Scholarship for two consecutive academic years.
-
-Through these roles and experiences, I have learned the importance of clear communication, respecting diverse perspectives, and effective teamwork. I have also strengthened my abilities in task prioritization, resource allocation, and time management.
-
+我的碩士研究聚焦於嵌入式系統與即時系統的能源效率議題，探討如何結合任務排程與異質記憶體（SRAM 與非揮發性記憶體）配置策略，透過延遲排程與記憶體感知設計，在滿足即時性限制的前提下，有效延長系統休眠時間並降低整體能耗。研究過程中著重於系統層級的建模、模擬與效能分析，期望能為能源受限系統提供更具實用性的設計方向。
 
 Personality
 ======
-I am enthusiastic about helping others and take pride in completing tasks responsibly. I prioritize my work according to urgency and strongly believe that punctuality is not only a key value but also a fundamental form of respect.
-
+個性上我做事負責，重視時間管理與承諾，在面對多項任務時能清楚判斷優先順序並妥善安排進度。同時也樂於協助他人完成交辦事項，並在團隊合作中保持良好的溝通與配合態度。平時維持規律跑步的習慣，以培養穩定的專注力與良好的身心狀態。
 
 Hobbies
 ======
-In my leisure time, I enjoy listening to a wide variety of podcasts, which broaden my knowledge and perspectives. To maintain a balanced lifestyle, I also jog two to three times a week for both fitness and relaxation.
+在閒暇時間，我喜歡收聽各類型的 Podcast，藉此拓展不同領域的觀點與知識。同時也固定每週進行兩到三次慢跑，作為調整生活節奏與保持運動習慣的方式。
 
 
 
